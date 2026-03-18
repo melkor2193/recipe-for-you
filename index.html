@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Recipe for You</title>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syne:wght@400;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --green: #00C832;
+      --black: #0A0A0A;
+      --white: #fff;
+      --gray: #888;
+      --bg: #F0F0F0;
+      --border: #D0D0D0;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Space Mono', monospace;
+      background: var(--bg);
+      color: var(--black);
+      line-height: 1.7;
+    }
+
+    header {
+      background: var(--white);
+      border-bottom: 3px solid var(--black);
+      padding: 20px 40px;
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    .logo {
+      font-family: 'Syne', sans-serif;
+      font-size: 22px;
+      font-weight: 800;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+
+    .logo span { color: var(--green); }
+
+    .badge {
+      background: var(--green);
+      color: var(--white);
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      padding: 4px 10px;
+      border-radius: 4px;
+      text-transform: uppercase;
+    }
+
+    main {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 60px 24px 100px;
+    }
+
+    .page-title {
+      font-family: 'Syne', sans-serif;
+      font-size: clamp(36px, 6vw, 64px);
+      font-weight: 800;
+      text-transform: uppercase;
+      line-height: 1.05;
+      letter-spacing: -1px;
+      margin-bottom: 8px;
+    }
+
+    .page-title span { color: var(--green); }
+
+    .updated {
+      color: var(--gray);
+      font-size: 12px;
+      letter-spacing: 1px;
+      margin-bottom: 48px;
+      text-transform: uppercase;
+    }
+
+    .lang-switcher {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 48px;
+    }
+
+    .lang-btn {
+      padding: 8px 20px;
+      border: 2px solid var(--black);
+      border-radius: 6px;
+      background: var(--white);
+      font-family: 'Space Mono', monospace;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      transition: all 0.15s;
+    }
+
+    .lang-btn.active, .lang-btn:hover {
+      background: var(--black);
+      color: var(--green);
+    }
+
+    .section {
+      background: var(--white);
+      border: 2px solid var(--black);
+      border-radius: 16px;
+      padding: 32px;
+      margin-bottom: 16px;
+      box-shadow: 5px 5px 0 var(--black);
+    }
+
+    .section-num {
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      color: var(--green);
+      text-transform: uppercase;
+      margin-bottom: 8px;
+    }
+
+    h2 {
+      font-family: 'Syne', sans-serif;
+      font-size: 20px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-bottom: 16px;
+    }
+
+    p { font-size: 14px; color: #333; margin-bottom: 12px; }
+    p:last-child { margin-bottom: 0; }
+
+    ul { padding-left: 20px; margin-bottom: 12px; }
+    li { font-size: 14px; color: #333; margin-bottom: 6px; }
+
+    .highlight {
+      background: #f0fff4;
+      border-left: 4px solid var(--green);
+      padding: 16px 20px;
+      border-radius: 0 8px 8px 0;
+      margin-top: 12px;
+    }
+
+    .highlight p { color: #1a5c2a; margin: 0; }
+
+    .contact-block {
+      background: var(--black);
+      border-radius: 12px;
+      padding: 24px;
+      margin-top: 16px;
+    }
+
+    .contact-block p { color: #aaa; }
+    .contact-block a { color: var(--green); text-decoration: none; }
+
+    footer {
+      text-align: center;
+      padding: 40px;
+      font-size: 12px;
+      color: var(--gray);
+      border-top: 2px solid var(--border);
+    }
+
+    [data-lang] { display: none; }
+    [data-lang].active { display: block; }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">Recipe <span>for You</span></div>
+  <div class="badge">Privacy Policy</div>
+</header>
+
+<main>
+  <div class="page-title">PRIVACY<br><span>POLICY</span></div>
+  <div class="updated">Last updated: January 2026</div>
+
+  <div class="lang-switcher">
+    <button class="lang-btn active" onclick="setLang('en')">🇺🇸 English</button>
+    <button class="lang-btn" onclick="setLang('ru')">🇷🇺 Русский</button>
+    <button class="lang-btn" onclick="setLang('es')">🇪🇸 Español</button>
+  </div>
+
+  <!-- ENGLISH -->
+  <div data-lang="en" class="active">
+
+    <div class="section">
+      <div class="section-num">01</div>
+      <h2>Introduction</h2>
+      <p>Recipe for You ("we", "our", or "the app") is a personal nutrition planning application. This Privacy Policy explains how we handle information when you use our app.</p>
+      <div class="highlight">
+        <p>✓ We do not collect, store, or transmit your personal data to our servers. All your profile data is stored locally on your device only.</p>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-num">02</div>
+      <h2>Data We Process</h2>
+      <p>The following information is entered by you and stored <strong>only on your device</strong> using local storage (AsyncStorage):</p>
+      <ul>
+        <li>Name, age, biological sex</li>
+        <li>Height, weight, muscle mass</li>
+        <li>Dietary goals and preferences</li>
+        <li>Food allergens and dislikes</li>
+        <li>City/region and weekly food budget</li>
+        <li>Meal history and nutrition statistics</li>
+      </ul>
+      <p>This data never leaves your device and is not transmitted to us.</p>
+    </div>
+
+    <div class="section">
+      <div class="section-num">03</div>
+      <h2>AI Meal Generation</h2>
+      <p>When you request a meal plan, the app sends anonymized profile parameters (goals, allergens, budget range, city name) to a third-party AI service (Groq API) via our proxy server hosted on Vercel. This data is used solely to generate meal recommendations and is not stored or used for any other purpose.</p>
+      <p>We do not send your name or any directly identifying information to the AI service.</p>
+    </div>
+
+    <div class="section">
+      <div class="section-num">04</div>
+      <h2>Third-Party Services</h2>
+      <p>The app uses the following third-party services:</p>
+      <ul>
+        <li><strong>Groq API</strong> — AI meal generation. Privacy policy: groq.com/privacy</li>
+        <li><strong>Vercel</strong> — Proxy server hosting. Privacy policy: vercel.com/legal/privacy-policy</li>
+        <li><strong>Google AdMob</strong> — Advertising. Privacy policy: policies.google.com/privacy</li>
+      </ul>
+      <p>Google AdMob may collect device identifiers and usage data to serve personalized ads in accordance with applicable laws, including GDPR consent requirements in the EU/EEA.</p>
+    </div>
+
+    <div class="section">
+      <div class="section-num">05</div>
+      <h2>Advertising & GDPR</h2>
+      <p>The app displays advertisements provided by Google AdMob. For users in the European Union and EEA, we request your consent before showing personalized ads, in compliance with GDPR and the ePrivacy Directive.</p>
+      <p>You may opt out of personalized advertising at any time in your device settings under Google → Ads → Opt out of Ads Personalization.</p>
+    </div>
+
+    <div class="section">
+      <div class="section-num">06</div>
+      <h2>Children's Privacy</h2>
+      <p>This app is not directed to children under the age of 13. We do not knowingly collect personal information from children.</p>
+    </div>
+
+    <div class="section">
+      <div class="section-num">07</div>
+      <h2>Data Deletion</h2>
+      <p>Since all data is stored locally on your device, you can delete all your data at any time by:</p>
+      <ul>
+        <li>Using the "Edit Profile" button to reset your profile</li>
+        <li>Uninstalling the app from your device</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <div class="section-num">08</div>
+      <h2>Changes to This Policy</h2>
+      <p>We may update this Privacy Policy from time to time. We will notify you of any changes by updating the date at the top of this page. Continued use of the app after changes constitutes acceptance of the updated policy.</p>
+    </div>
+
+    <div class="section">
+      <div class="section-num">09</div>
+      <h2>Contact Us</h2>
+      <div class="contact-block">
+        <p>If you have any questions about this Privacy Policy, please contact us:</p>
+        <p style="margin-top:12px;"><a href="mailto:recipeforyou.app@gmail.com">recipeforyou.app@gmail.com</a></p>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- RUSSIAN -->
+  <div data-lang="ru">
+
+    <div class="section">
+      <div class="section-num">01</div>
+      <h2>Введение</h2>
+      <p>Recipe for You («мы», «наше», «приложение») — персональный планировщик питания. Настоящая Политика конфиденциальности объясняет, как мы обрабатываем информацию при использовании приложения.</p>
+      <div class="highlight">
+        <p>✓ Мы не собираем, не храним и не передаём ваши личные данные на наши серверы. Все данные профиля хранятся исключительно локально на вашем устройстве.</p>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-num">02</div>
+      <h2>Обрабатываемые данные</h2>
+      <p>Следующая информация вводится вами и хранится <strong>только на вашем устройстве</strong> в локальном хранилище (AsyncStorage):</p>
+      <ul>
+        <li>Имя, возраст, биологический пол</li>
+        <li>Рост, вес, мышечная масса</li>
+        <li>Цели и предпочтения в питании</li>
+        <li>Аллергены и нелюбимые продукты</li>
+        <li>Город/регион и недельный бюджет на питание</li>
+        <li>История приёмов пищи и статистика КБЖУ</li>
+      </ul>
+      <p>Эти данные никогда не покидают ваше устройство и не передаются нам.</p>
+    </div>
+
+    <div class="section">
+      <div class="section-num">03</div>
+      <h2>Генерация меню с помощью ИИ</h2>
+      <p>При запросе меню приложение отправляет анонимизированные параметры профиля (цели, аллергены, диапазон бюджета, название города) в сторонний сервис ИИ (Groq API) через наш прокси-сервер на Vercel. Эти данные используются исключительно для генерации рекомендаций и не хранятся.</p>
+      <p>Мы не отправляем ваше имя или иные прямо идентифицирующие данные в сервис ИИ.</p>
+    </div>
+
+    <div class="section">
+      <div class="section-num">04</div>
+      <h2>Сторонние сервисы</h2>
+      <p>Приложение использует следующие сторонние сервисы:</p>
+      <ul>
+        <li><strong>Groq API</strong> — генерация меню ИИ. Политика: groq.com/privacy</li>
+        <li><strong>Vercel</strong> — хостинг прокси-сервера. Политика: vercel.com/legal/privacy-policy</li>
+        <li><strong>Google AdMob</strong> — реклама. Политика: policies.google.com/privacy</li>
+      </ul>
+      <p>Google AdMob может собирать идентификаторы устройства и данные об использовании для показа персонализированной рекламы.</p>
+    </div>
+
+    <div class="section">
+      <div class="section-num">05</div>
+      <h2>Реклама</h2>
+      <p>Приложение показывает рекламу через Google AdMob. Для пользователей из ЕС мы запрашиваем согласие перед показом персонализированной рекламы в соответствии с GDPR.</p>
+      <p>Вы можете отказаться от персонализированной рекламы в настройках устройства: Google → Реклама → Отказаться от персонализации.</p>
+    </div>
+
+    <div class="section">
+      <div class="section-num">06</div>
+      <h2>Защита данных детей</h2>
+      <p>Приложение не предназначено для детей младше 13 лет. Мы не собираем намеренно личные данные детей.</p>
+    </div>
+
+    <div class="section">
+      <div class="section-num">07</div>
+      <h2>Удаление данных</h2>
+      <p>Поскольку все данные хранятся локально на вашем устройстве, вы можете удалить их в любой момент:</p>
+      <ul>
+        <li>Нажав «Изменить профиль» для сброса данных профиля</li>
+        <li>Удалив приложение с устройства</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <div class="section-num">08</div>
+      <h2>Изменения политики</h2>
+      <p>Мы можем периодически обновлять настоящую Политику. Об изменениях мы уведомляем путём обновления даты вверху страницы. Продолжение использования приложения означает согласие с обновлённой политикой.</p>
+    </div>
+
+    <div class="section">
+      <div class="section-num">09</div>
+      <h2>Контакты</h2>
+      <div class="contact-block">
+        <p>По вопросам о данной Политике конфиденциальности обращайтесь:</p>
+        <p style="margin-top:12px;"><a href="mailto:recipeforyou.app@gmail.com">recipeforyou.app@gmail.com</a></p>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- SPANISH -->
+  <div data-lang="es">
+
+    <div class="section">
+      <div class="section-num">01</div>
+      <h2>Introducción</h2>
+      <p>Recipe for You ("nosotros", "nuestra", "la app") es una aplicación personal de planificación nutricional. Esta Política de Privacidad explica cómo manejamos la información cuando usas nuestra app.</p>
+      <div class="highlight">
+        <p>✓ No recopilamos, almacenamos ni transmitimos tus datos personales a nuestros servidores. Todos los datos de tu perfil se almacenan localmente en tu dispositivo.</p>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-num">02</div>
+      <h2>Datos que procesamos</h2>
+      <p>La siguiente información es introducida por ti y almacenada <strong>solo en tu dispositivo</strong> usando almacenamiento local (AsyncStorage):</p>
+      <ul>
+        <li>Nombre, edad, sexo biológico</li>
+        <li>Altura, peso, masa muscular</li>
+        <li>Objetivos y preferencias alimentarias</li>
+        <li>Alérgenos y alimentos no deseados</li>
+        <li>Ciudad/región y presupuesto semanal de alimentación</li>
+        <li>Historial de comidas y estadísticas nutricionales</li>
+      </ul>
+      <p>Estos datos nunca salen de tu dispositivo y no nos son transmitidos.</p>
+    </div>
+
+    <div class="section">
+      <div class="section-num">03</div>
+      <h2>Generación de menús con IA</h2>
+      <p>Cuando solicitas un plan de comidas, la app envía parámetros de perfil anonimizados (objetivos, alérgenos, rango de presupuesto, nombre de ciudad) a un servicio de IA de terceros (Groq API) a través de nuestro servidor proxy alojado en Vercel. Estos datos se usan únicamente para generar recomendaciones.</p>
+    </div>
+
+    <div class="section">
+      <div class="section-num">04</div>
+      <h2>Servicios de terceros</h2>
+      <ul>
+        <li><strong>Groq API</strong> — Generación de menús IA. Política: groq.com/privacy</li>
+        <li><strong>Vercel</strong> — Alojamiento del proxy. Política: vercel.com/legal/privacy-policy</li>
+        <li><strong>Google AdMob</strong> — Publicidad. Política: policies.google.com/privacy</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <div class="section-num">05</div>
+      <h2>Publicidad y GDPR</h2>
+      <p>La app muestra publicidad de Google AdMob. Para usuarios en la UE, solicitamos tu consentimiento antes de mostrar anuncios personalizados, de acuerdo con el GDPR.</p>
+      <p>Puedes desactivar la publicidad personalizada en Ajustes del dispositivo → Google → Anuncios → Inhabilitar personalización de anuncios.</p>
+    </div>
+
+    <div class="section">
+      <div class="section-num">06</div>
+      <h2>Privacidad de menores</h2>
+      <p>Esta app no está dirigida a menores de 13 años. No recopilamos conscientemente información personal de niños.</p>
+    </div>
+
+    <div class="section">
+      <div class="section-num">07</div>
+      <h2>Eliminación de datos</h2>
+      <ul>
+        <li>Usando el botón "Editar perfil" para restablecer tu perfil</li>
+        <li>Desinstalando la app de tu dispositivo</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <div class="section-num">08</div>
+      <h2>Cambios en esta política</h2>
+      <p>Podemos actualizar esta Política periódicamente. Te notificaremos actualizando la fecha en la parte superior de esta página.</p>
+    </div>
+
+    <div class="section">
+      <div class="section-num">09</div>
+      <h2>Contacto</h2>
+      <div class="contact-block">
+        <p>Si tienes preguntas sobre esta Política de Privacidad, contáctanos:</p>
+        <p style="margin-top:12px;"><a href="mailto:recipeforyou.app@gmail.com">recipeforyou.app@gmail.com</a></p>
+      </div>
+    </div>
+
+  </div>
+
+</main>
+
+<footer>
+  © 2026 Recipe for You · <a href="mailto:recipeforyou.app@gmail.com" style="color:var(--green);text-decoration:none;">recipeforyou.app@gmail.com</a>
+</footer>
+
+<script>
+  function setLang(lang) {
+    document.querySelectorAll('[data-lang]').forEach(el => el.classList.remove('active'));
+    document.querySelectorAll('.lang-btn').forEach(el => el.classList.remove('active'));
+    document.querySelector('[data-lang="' + lang + '"]').classList.add('active');
+    event.target.classList.add('active');
+  }
+</script>
+
+</body>
+</html>
